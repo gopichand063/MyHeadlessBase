@@ -1,0 +1,22 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Local configuration (Sabse important, isme tera SDK path hai)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ files (Agar kabhi use kiya toh)
+.idea/
+*.iml
+.navigation/
+
+# Output APKs (Inhe GitHub par nahi, releases mein rakhte hain)
+*.apk
+*.aab
+
+# System files
+.DS_Store
